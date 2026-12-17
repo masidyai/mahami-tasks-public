@@ -1,0 +1,16 @@
+{
+  "name": "mahami-tasks",
+  "version": "1.0.0",
+  "description": "مهامي — تطبيق بسيط لتنظيم المهام اليومية (HTML/CSS/JS)",
+  "main": "app.js",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "keywords": ["tasks", "todo", "arabic", "rtl"],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "jsdom": "^31.2.0"
+  }
+}
